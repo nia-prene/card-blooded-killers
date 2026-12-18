@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://2c7iydj2bb5j"]
+
+[ext_resource type="Script" uid="uid://bpnxagm8q7bva" path="res://scripts/demo_shuffle_scene.gd" id="1_7iqcc"]
+[ext_resource type="Resource" uid="uid://h8ikkp2xykra" path="res://sprites/card_art.tres" id="2_p8f5w"]
+
+[node name="DemoShuffleScene" type="Control" unique_id=510352084]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7iqcc")
+card_art = ExtResource("2_p8f5w")

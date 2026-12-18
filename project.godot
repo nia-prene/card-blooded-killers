@@ -1,0 +1,36 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Card Blooded Killers"
+run/main_scene="uid://h2dt3xcacsd4"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
+
+[autoload]
+
+CardRenderPool="*uid://ccv8ia4yfpqce"
+CardTextureCache="*uid://biiigywwx4tdy"
+DragManager="*uid://dui4gmi4bq4hg"
+CardAnimator="*uid://cj80ruulwrnll"
+
+[display]
+
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"

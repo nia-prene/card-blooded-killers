@@ -1,0 +1,5 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bxk11mwbmyk4y"]
+
+[resource]
+transparency = 1
+roughness = 0.31

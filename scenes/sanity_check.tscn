@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bpov3jc8hphp6"]
+
+[ext_resource type="Script" uid="uid://oeuwr4laabdc" path="res://scripts/sanity_check_scene.gd" id="1_c0o24"]
+[ext_resource type="Resource" uid="uid://h8ikkp2xykra" path="res://sprites/card_art.tres" id="2_n1yu1"]
+
+[node name="SanityCheck" type="Control" unique_id=686267285]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_c0o24")
+card_art = ExtResource("2_n1yu1")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1527445457]

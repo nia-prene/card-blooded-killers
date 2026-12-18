@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://b4a73oa1141g7"]
+
+[ext_resource type="Script" uid="uid://ryqdybftsfxc" path="res://scripts/card_render_rig.gd" id="1_ktuci"]
+
+[node name="CardRenderRig" type="SubViewport" unique_id=1164834908]
+transparent_bg = true
+handle_input_locally = false
+size = Vector2i(732, 1024)
+script = ExtResource("1_ktuci")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1173489258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1)
+projection = 1
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2046224164]
+transform = Transform3D(0.92387944, 0.35355338, -0.1464466, 0, 0.3826834, 0.92387944, 0.38268343, -0.8535533, 0.35355335, 0, 0, 0)

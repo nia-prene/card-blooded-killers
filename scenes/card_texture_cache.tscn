@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://biiigywwx4tdy"]
+
+[ext_resource type="Script" uid="uid://c6hcuw41etqb5" path="res://scripts/card_texture_cache.gd" id="1_dghtd"]
+[ext_resource type="PackedScene" uid="uid://d3snqec4j35eg" path="res://scenes/card_mesh_3d.tscn" id="2_wigtj"]
+[ext_resource type="Resource" uid="uid://h8ikkp2xykra" path="res://sprites/card_art.tres" id="3_tlsdi"]
+
+[node name="CardTextureCache" type="Node" unique_id=794330299]
+script = ExtResource("1_dghtd")
+card_mesh_scene = ExtResource("2_wigtj")
+art = ExtResource("3_tlsdi")

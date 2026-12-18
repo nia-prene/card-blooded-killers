@@ -1,0 +1,11 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Editor crash/autosave leftovers
+*.tmp
+
+# Exported builds
+*.exe
+*.pck
+build/

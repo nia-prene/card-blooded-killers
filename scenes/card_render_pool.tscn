@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://ccv8ia4yfpqce"]
+
+[ext_resource type="Script" uid="uid://cf7jiw4plem1j" path="res://scripts/card_render_pool.gd" id="1_n7pch"]
+[ext_resource type="PackedScene" uid="uid://b4a73oa1141g7" path="res://scenes/rig_scene.tscn" id="2_li3ib"]
+
+[node name="CardRenderPool" type="Node" unique_id=385175768]
+script = ExtResource("1_n7pch")
+rig_scene = ExtResource("2_li3ib")

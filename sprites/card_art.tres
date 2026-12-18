@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="CardArt" format=3 uid="uid://h8ikkp2xykra"]
+
+[ext_resource type="Texture2D" uid="uid://cyoj4axxfyqcc" path="res://sprites/placeholder/card_back.png" id="1_etpnx"]
+[ext_resource type="FontFile" uid="uid://7s55oorctkuu" path="res://fonts/propaganda.ttf" id="2_alrag"]
+[ext_resource type="Texture2D" uid="uid://dpemapn8dphdi" path="res://sprites/placeholder/card_art.png" id="2_uusto"]
+[ext_resource type="Material" uid="uid://bxk11mwbmyk4y" path="res://materials/card_material.tres" id="3_2fj1w"]
+[ext_resource type="Texture2D" uid="uid://bd0jcuhn4qv2x" path="res://sprites/Card Front.png" id="3_besmk"]
+[ext_resource type="Script" uid="uid://ddo58t1iaajuf" path="res://scripts/card_art.gd" id="5_7hvlw"]
+[ext_resource type="Texture2D" uid="uid://carqbj7pvtlff" path="res://sprites/Ace of Clubs.png" id="5_besmk"]
+[ext_resource type="Texture2D" uid="uid://c50k61lgdkh0e" path="res://sprites/Pip of Clubs.png" id="6_fmivo"]
+[ext_resource type="Texture2D" uid="uid://b3k2jemi4i47p" path="res://sprites/Ace of Diamonds.png" id="8_75u6k"]
+[ext_resource type="Texture2D" uid="uid://cya16qwancboq" path="res://sprites/King of Clubs.png" id="8_nmet3"]
+[ext_resource type="Texture2D" uid="uid://msh6bqr5hyhi" path="res://sprites/Queen of Clubs.png" id="9_lsqyq"]
+[ext_resource type="Texture2D" uid="uid://b2j6ka2rrn4wt" path="res://sprites/Pip of Diamonds.png" id="9_nmet3"]
+[ext_resource type="Texture2D" uid="uid://bjqgypfjsalp8" path="res://sprites/King of Diamonds.png" id="10_lsqyq"]
+[ext_resource type="Texture2D" uid="uid://mwwt41p7v1mu" path="res://sprites/Queen of Diamonds.png" id="11_qfmfs"]
+[ext_resource type="Texture2D" uid="uid://wu0nhp35o60" path="res://sprites/Ace of Hearts.png" id="12_wbdm2"]
+[ext_resource type="Texture2D" uid="uid://lj18pk1osb5t" path="res://sprites/Pip of Hearts.png" id="13_e6m25"]
+[ext_resource type="Texture2D" uid="uid://v0ues3r7wbhe" path="res://sprites/King of Hearts.png" id="14_ir50v"]
+[ext_resource type="Texture2D" uid="uid://pncpq7oehyiw" path="res://sprites/Queen of Hearts.png" id="15_yjmrs"]
+[ext_resource type="Texture2D" uid="uid://dy2r0mbo7s14d" path="res://sprites/Ace of Spades.png" id="17_nfvu6"]
+[ext_resource type="Texture2D" uid="uid://cnrnqwnbx1ff" path="res://sprites/Pip of Spades.png" id="18_ki1j0"]
+[ext_resource type="Texture2D" uid="uid://uve5s04b0bwl" path="res://sprites/King of Spades.png" id="19_7j30u"]
+[ext_resource type="Texture2D" uid="uid://b54bx3ell67p4" path="res://sprites/Queen of Spades.png" id="20_mwjsm"]
+
+[resource]
+script = ExtResource("5_7hvlw")
+card_material = ExtResource("3_2fj1w")
+card_front = ExtResource("3_besmk")
+card_back = ExtResource("1_etpnx")
+card_font = ExtResource("2_alrag")
+red_color = Color(1, 1, 1, 1)
+black_color = Color(1, 1, 1, 1)
+spades_icon = ExtResource("18_ki1j0")
+hearts_icon = ExtResource("13_e6m25")
+diamonds_icon = ExtResource("9_nmet3")
+clubs_icon = ExtResource("6_fmivo")
+spades_jack = ExtResource("2_uusto")
+spades_queen = ExtResource("20_mwjsm")
+spades_king = ExtResource("19_7j30u")
+hearts_jack = ExtResource("2_uusto")
+hearts_queen = ExtResource("15_yjmrs")
+hearts_king = ExtResource("14_ir50v")
+diamonds_jack = ExtResource("2_uusto")
+diamonds_queen = ExtResource("11_qfmfs")
+diamonds_king = ExtResource("10_lsqyq")
+clubs_jack = ExtResource("2_uusto")
+clubs_queen = ExtResource("9_lsqyq")
+clubs_king = ExtResource("8_nmet3")
+spades_ace = ExtResource("17_nfvu6")
+hearts_ace = ExtResource("12_wbdm2")
+diamonds_ace = ExtResource("8_75u6k")
+clubs_ace = ExtResource("5_besmk")
